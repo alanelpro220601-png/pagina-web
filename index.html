@@ -3,72 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Presentación UAT</title>
+  <title>Dashboard de Evaluación</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="container">
+  <div class="sidebar">
 
-  <h1>Presentación y Validación UAT</h1>
+    <h2>WEB TEST</h2>
 
-  <p class="intro">
-    Validación final del sitio web mediante pruebas de usuario.
-  </p>
+    <ul>
+      <li>🏠 Inicio</li>
+      <li>✔ Funciones</li>
+      <li>🌐 API</li>
+      <li>📱 Responsive</li>
+    </ul>
 
-  <div class="cards">
+  </div>
 
-    <div class="card">
-      <h2>Acceso</h2>
+  <div class="main">
 
-      <p><b>Usuario:</b> admin</p>
-      <p><b>Contraseña:</b> 12345</p>
+    <div class="top">
 
-      <button onclick="login()">
-        Iniciar Sesión
-      </button>
-    </div>
-
-    <div class="card">
-      <h2>Objetivo</h2>
+      <h1>Dashboard de Evaluación Web</h1>
 
       <p>
-        Mostrar el funcionamiento del sitio web,
-        validar calidad y experiencia del usuario.
+        Sistema de validación de funcionalidades y pruebas web.
       </p>
+
     </div>
 
-    <div class="card">
-      <h2>Funciones</h2>
+    <div class="contenedor">
 
-      <ul>
-        <li>Diseño responsivo ✔</li>
-        <li>Pruebas funcionales ✔</li>
-        <li>Integración API ✔</li>
-      </ul>
+      <div class="box">
 
-      <button onclick="mostrar()">
-        Mostrar Mensaje
-      </button>
+        <h2>Prueba Funcional</h2>
+
+        <p>
+          Validación de botones y acciones del sistema.
+        </p>
+
+        <button onclick="mensaje()">
+          Ejecutar
+        </button>
+
+      </div>
+
+      <div class="box">
+
+        <h2>Integración API</h2>
+
+        <p>
+          Cargar información desde internet.
+        </p>
+
+        <button onclick="api()">
+          Obtener Datos
+        </button>
+
+        <div id="resultado"></div>
+
+      </div>
+
+      <div class="box">
+
+        <h2>Estado del Sistema</h2>
+
+        <div class="estado verde">
+          Sistema Activo
+        </div>
+
+        <div class="estado azul">
+          Responsive OK
+        </div>
+
+        <div class="estado morado">
+          Navegadores OK
+        </div>
+
+      </div>
+
     </div>
 
   </div>
-
-  <div class="feedback">
-
-    <h2>Retroalimentación</h2>
-
-    <textarea placeholder="Escribe una opinión..."></textarea>
-
-    <button onclick="enviar()">
-      Enviar
-    </button>
-
-  </div>
-
-</div>
 
 <script src="script.js"></script>
 
