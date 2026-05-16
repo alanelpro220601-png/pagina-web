@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación UAT</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Presentación y Validación UAT</h1>
+
+  <p class="intro">
+    Validación final del sitio web mediante pruebas de usuario.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h2>Acceso</h2>
+
+      <p><b>Usuario:</b> admin</p>
+      <p><b>Contraseña:</b> 12345</p>
+
+      <button onclick="login()">
+        Iniciar Sesión
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>Objetivo</h2>
+
+      <p>
+        Mostrar el funcionamiento del sitio web,
+        validar calidad y experiencia del usuario.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Funciones</h2>
+
+      <ul>
+        <li>Diseño responsivo ✔</li>
+        <li>Pruebas funcionales ✔</li>
+        <li>Integración API ✔</li>
+      </ul>
+
+      <button onclick="mostrar()">
+        Mostrar Mensaje
+      </button>
+    </div>
+
+  </div>
+
+  <div class="feedback">
+
+    <h2>Retroalimentación</h2>
+
+    <textarea placeholder="Escribe una opinión..."></textarea>
+
+    <button onclick="enviar()">
+      Enviar
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
